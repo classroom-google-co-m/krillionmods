@@ -1,25 +1,28 @@
 # Krillion Mods
 
-A Krillion-inspired guessing game with two modes:
+A pixel-art guessing game with separate Unlimited and Elimination pages.
 
-- **Unlimited:** answer prompts and see how deep each valid answer sinks.
-- **Elimination:** join by name, answer the shared question within 10 seconds, and survive with hearts. After each round, everyone’s answer is revealed. The most common correct answer loses a heart; blank and incorrect answers always lose one.
-- Correct answers charge a bonus-heart meter based on rarity: Plankton +4, Too Clever or Schooler +5, Rare +10, Deep Cut +20, and One in a Krillion +100. At 100 charge, you gain a heart.
+- **Unlimited:** seven randomly selected prompts per dive, with accepted answers grouped into synonym clusters and scored from real respondent counts.
+- **Elimination:** a shuffled question deck, simulated arena opponents sampled using the same survey weights, ten-second answers, and a reveal after the round timer.
 
-## Project layout
+## Files
 
-- `index.html` — game page
-- `style.css` — pixel styling and mode layouts
+- `index.html` — mode menu
+- `unlimited.html` — Unlimited subsite
+- `elimination.html` — Elimination subsite
 - `main.js` — game logic
-- `05rzx4yxjp9lo.css`, `13u1qt5rrpzaw.css`, `21gcs1uxjvfow.css`, `43d2me9lbmnc5.css` — captured Krillion stylesheets
-- `assets/` — asset notes
+- `questions.js` / `questions.json` — 50 crowdsourced questions and answer clusters
+- `style.css` — game styling and animation easing
+- the four hashed CSS files — captured Krillion stylesheets
+- `DATA_ATTRIBUTION.md` — dataset credit and license
+- `CLOUDFLARE_MULTIPLAYER.md` — how to replace simulated opponents with real players
 
-## Run it
+## Run locally
 
-Open `index.html` in a browser, or serve this folder with any static web server. The page has no build step or dependencies.
+Open `index.html` in a browser or serve the folder with a static web server. There is no build step.
 
-## Note on multiplayer
+## About the weights
 
-The arena currently uses simulated opponents so the elimination loop is playable as a static site. Real players sharing a live room will need a realtime service and server-side round resolution.
+Answer weights come from respondent counts in the ProtoQA crowdsourced set. Answers in each synonym cluster share that cluster's recorded count. Rarity thresholds and points are this project's rules; they are not Krillion's private scoring data. See `DATA_ATTRIBUTION.md`.
 
-Tier sprites are loaded from public image paths on [krillion.io](https://krillion.io).
+Elimination is currently playable with simulated opponents. Live cross-device rooms need the Worker and Durable Object backend described in `CLOUDFLARE_MULTIPLAYER.md`.
