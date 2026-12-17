@@ -1,3 +1,5 @@
 # Assets
 
-The game uses the public Krillion tier sprites hosted at `https://krillion.io/tiers/`. Keep any original project artwork or locally licensed assets in this folder.
+Krillion tier sprites are loaded from public image URLs hosted at `https://krillion.io/tiers/`.
+
+Question and answer weights are bundled in `questions.js` from the CC BY 4.0 ProtoQA crowdsourced development set; see `DATA_ATTRIBUTION.md`.
