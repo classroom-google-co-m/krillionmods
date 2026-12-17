@@ -2,16 +2,17 @@
 
 A Krillion-inspired guessing game with two modes:
 
-- **Unlimited:** answer seven prompts and see how deep each valid answer sinks.
-- **Elimination:** enter a name, answer the same prompt as the arena, and try to survive with three hearts. The most common correct answer loses a heart; blank and incorrect answers always lose one.
+- **Unlimited:** answer prompts and see how deep each valid answer sinks.
+- **Elimination:** join by name, answer the shared question within 10 seconds, and survive with hearts. After each round, everyone’s answer is revealed. The most common correct answer loses a heart; blank and incorrect answers always lose one.
+- Correct answers charge a bonus-heart meter based on rarity: Plankton +4, Too Clever or Schooler +5, Rare +10, Deep Cut +20, and One in a Krillion +100. At 100 charge, you gain a heart.
 
 ## Project layout
 
 - `index.html` — game page
-- `style.css` — page layout and Krillion-inspired styling
+- `style.css` — pixel styling and mode layouts
 - `main.js` — game logic
 - `05rzx4yxjp9lo.css`, `13u1qt5rrpzaw.css`, `21gcs1uxjvfow.css`, `43d2me9lbmnc5.css` — captured Krillion stylesheets
-- `assets/` — artwork and asset notes
+- `assets/` — asset notes
 
 ## Run it
 
