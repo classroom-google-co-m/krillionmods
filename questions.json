@@ -1,0 +1,5094 @@
+[
+  {
+    "id": "r1q1",
+    "question": "Name something that is hard to guess about a person you are just meeting.",
+    "total": 98,
+    "answers": [
+      {
+        "count": 35,
+        "values": [
+          "their age",
+          "birthday date",
+          "zodiac sign",
+          "age",
+          "birthday",
+          "birth place",
+          "sign",
+          "year old"
+        ]
+      },
+      {
+        "count": 28,
+        "values": [
+          "thoughts",
+          "favorite color",
+          "favorite food",
+          "their thoughts",
+          "bad habits",
+          "self esteem",
+          "thought",
+          "who they like",
+          "your interests",
+          "music taste",
+          "favorite movie",
+          "if you like someone",
+          "the feelings",
+          "pleasures",
+          "favorite song",
+          "will have good feelings",
+          "honesty",
+          "color",
+          "dreams",
+          "food taste",
+          "trust",
+          "his favorite color",
+          "personality"
+        ]
+      },
+      {
+        "count": 12,
+        "values": [
+          "last name",
+          "name"
+        ]
+      },
+      {
+        "count": 11,
+        "values": [
+          "his virginity",
+          "their house",
+          "traumas",
+          "religion",
+          "past",
+          "salary",
+          "his religion",
+          "job",
+          "education"
+        ]
+      },
+      {
+        "count": 6,
+        "values": [
+          "who are your parents",
+          "mother's name",
+          "parents name",
+          "partner",
+          "dad's name"
+        ]
+      },
+      {
+        "count": 5,
+        "values": [
+          "iq",
+          "height",
+          "weight",
+          "allergies"
+        ]
+      },
+      {
+        "count": 1,
+        "values": [
+          "underwear"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "r1q2",
+    "question": "What could be some of the reasons you could be called to your kid's school?",
+    "total": 95,
+    "answers": [
+      {
+        "count": 33,
+        "values": [
+          "lacks of regulations",
+          "trouble",
+          "behavior",
+          "ticket",
+          "bullying",
+          "disobedience",
+          "bad corporation",
+          "antics",
+          "misbehavior",
+          "bad behavior",
+          "bad behaviour",
+          "conduct",
+          "he behaved badly",
+          "bad character",
+          "misbehave",
+          "misbehaving",
+          "problem in classes",
+          "indiscipline"
+        ]
+      },
+      {
+        "count": 30,
+        "values": [
+          "for an argument",
+          "a fight",
+          "fights",
+          "fighting",
+          "party",
+          "for hitting another child",
+          "fight",
+          "they were fighting"
+        ]
+      },
+      {
+        "count": 16,
+        "values": [
+          "an emergency",
+          "they are sick",
+          "diseased",
+          "disease and fights",
+          "injury",
+          "got hurt",
+          "accident",
+          "sick",
+          "emergency",
+          "disease"
+        ]
+      },
+      {
+        "count": 6,
+        "values": [
+          "ratings",
+          "study",
+          "bad grades"
+        ]
+      },
+      {
+        "count": 6,
+        "values": [
+          "they miss a class",
+          "they left the breakfast",
+          "doesn't go to school",
+          "for missing class",
+          "absence",
+          "they don't attend classes"
+        ]
+      },
+      {
+        "count": 2,
+        "values": [
+          "good grades",
+          "congratulate me"
+        ]
+      },
+      {
+        "count": 1,
+        "values": [
+          "discussion"
+        ]
+      },
+      {
+        "count": 1,
+        "values": [
+          "tuition fees"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "r1q3",
+    "question": "Name something a monk probably would not own.",
+    "total": 95,
+    "answers": [
+      {
+        "count": 22,
+        "values": [
+          "guns",
+          "arm",
+          "weapon",
+          "gun",
+          "weapons"
+        ]
+      },
+      {
+        "count": 18,
+        "values": [
+          "preservative",
+          "porn movie",
+          "playboy magazine",
+          "porn magazine",
+          "lingerie",
+          "a vibrator",
+          "sex toy",
+          "pornography",
+          "sex toys",
+          "porn",
+          "sexual desire",
+          "condom",
+          "playboy"
+        ]
+      },
+      {
+        "count": 16,
+        "values": [
+          "cell phone",
+          "car",
+          "cellphone",
+          "a gaming console",
+          "watch",
+          "smartphone",
+          "phone"
+        ]
+      },
+      {
+        "count": 11,
+        "values": [
+          "drug",
+          "weed",
+          "drugs",
+          "alcohol",
+          "cigars",
+          "beer"
+        ]
+      },
+      {
+        "count": 9,
+        "values": [
+          "have relationships",
+          "wife",
+          "have sex"
+        ]
+      },
+      {
+        "count": 8,
+        "values": [
+          "jewelry",
+          "money",
+          "gold"
+        ]
+      },
+      {
+        "count": 4,
+        "values": [
+          "cross",
+          "bible",
+          "scapular"
+        ]
+      },
+      {
+        "count": 3,
+        "values": [
+          "hair"
+        ]
+      },
+      {
+        "count": 2,
+        "values": [
+          "pants",
+          "clothes"
+        ]
+      },
+      {
+        "count": 2,
+        "values": [
+          "tattoo",
+          "piercings"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "r1q5",
+    "question": "Name something that people usually do before they leave the house for work?",
+    "total": 98,
+    "answers": [
+      {
+        "count": 43,
+        "values": [
+          "brush their teeth",
+          "go to the bathroom",
+          "showering",
+          "wash",
+          "defecate",
+          "shower",
+          "get a shower",
+          "teeth brushing",
+          "bath",
+          "take a bath"
+        ]
+      },
+      {
+        "count": 30,
+        "values": [
+          "eat something",
+          "eat",
+          "breakfast",
+          "have breakfast",
+          "drink coffee"
+        ]
+      },
+      {
+        "count": 7,
+        "values": [
+          "dress",
+          "dress up"
+        ]
+      },
+      {
+        "count": 7,
+        "values": [
+          "grab keys",
+          "lock the door",
+          "take the keys",
+          "close the door",
+          "close the house",
+          "turn the lights off",
+          "phone"
+        ]
+      },
+      {
+        "count": 5,
+        "values": [
+          "looking",
+          "comb",
+          "brush",
+          "look in the mirror"
+        ]
+      },
+      {
+        "count": 4,
+        "values": [
+          "say gooobye",
+          "sons",
+          "say goodbye"
+        ]
+      },
+      {
+        "count": 1,
+        "values": [
+          "jogging"
+        ]
+      },
+      {
+        "count": 1,
+        "values": [
+          "pray"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "r1q6",
+    "question": "Name something you are likely making if you buy milk, eggs, sugar and cream.",
+    "total": 97,
+    "answers": [
+      {
+        "count": 75,
+        "values": [
+          "cakes",
+          "cake",
+          "milk cake",
+          "a cake"
+        ]
+      },
+      {
+        "count": 9,
+        "values": [
+          "pie"
+        ]
+      },
+      {
+        "count": 7,
+        "values": [
+          "ice cream",
+          "dessert",
+          "pastry",
+          "custard",
+          "flan"
+        ]
+      },
+      {
+        "count": 6,
+        "values": [
+          "pancakes",
+          "waffles"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "r1q7",
+    "question": "Name a vegetable that is about as big as your head.",
+    "total": 99,
+    "answers": [
+      {
+        "count": 54,
+        "values": [
+          "pumking",
+          "calabaza pumking",
+          "auyama",
+          "pumpkin"
+        ]
+      },
+      {
+        "count": 21,
+        "values": [
+          "cabbage",
+          "lettuce"
+        ]
+      },
+      {
+        "count": 17,
+        "values": [
+          "melon",
+          "cantaloupe",
+          "watermelon"
+        ]
+      },
+      {
+        "count": 4,
+        "values": [
+          "cucumber",
+          "zucchini"
+        ]
+      },
+      {
+        "count": 1,
+        "values": [
+          "cauliflower"
+        ]
+      },
+      {
+        "count": 1,
+        "values": [
+          "potato"
+        ]
+      },
+      {
+        "count": 1,
+        "values": [
+          "tomato"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "r1q8",
+    "question": "Name a luxury people give up while traveling.",
+    "total": 96,
+    "answers": [
+      {
+        "count": 23,
+        "values": [
+          "own house",
+          "leave home",
+          "sleep in a bed",
+          "sleep comfortable",
+          "home comfort",
+          "house",
+          "the home envoirment",
+          "soft beds",
+          "sleep late",
+          "home",
+          "bedding",
+          "sleep",
+          "bed",
+          "your home"
+        ]
+      },
+      {
+        "count": 15,
+        "values": [
+          "luxury cars",
+          "own car",
+          "car",
+          "a lot of vehicles"
+        ]
+      },
+      {
+        "count": 14,
+        "values": [
+          "read",
+          "television",
+          "computer",
+          "headphones",
+          "tv",
+          "phone"
+        ]
+      },
+      {
+        "count": 12,
+        "values": [
+          "toilet",
+          "bathroom"
+        ]
+      },
+      {
+        "count": 10,
+        "values": [
+          "restaurant",
+          "baggage",
+          "suitcase",
+          "hotel",
+          "hotel room"
+        ]
+      },
+      {
+        "count": 8,
+        "values": [
+          "clothes",
+          "jewelry",
+          "watch",
+          "bracelets",
+          "sunglasses",
+          "pajama"
+        ]
+      },
+      {
+        "count": 6,
+        "values": [
+          "comfort",
+          "air conditioning"
+        ]
+      },
+      {
+        "count": 4,
+        "values": [
+          "wine",
+          "home food",
+          "eat",
+          "drinks"
+        ]
+      },
+      {
+        "count": 2,
+        "values": [
+          "family"
+        ]
+      },
+      {
+        "count": 2,
+        "values": [
+          "your intimacy",
+          "privacy"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "r1q9",
+    "question": "Name a sport that requires a lot of equipment.",
+    "total": 99,
+    "answers": [
+      {
+        "count": 36,
+        "values": [
+          "football",
+          "rugby",
+          "nfl",
+          "american football"
+        ]
+      },
+      {
+        "count": 23,
+        "values": [
+          "hockey"
+        ]
+      },
+      {
+        "count": 14,
+        "values": [
+          "soccer"
+        ]
+      },
+      {
+        "count": 8,
+        "values": [
+          "baseball",
+          "basseball"
+        ]
+      },
+      {
+        "count": 5,
+        "values": [
+          "golf"
+        ]
+      },
+      {
+        "count": 4,
+        "values": [
+          "motocross",
+          "races",
+          "car racing",
+          "formula 1"
+        ]
+      },
+      {
+        "count": 2,
+        "values": [
+          "basketball",
+          "hoops"
+        ]
+      },
+      {
+        "count": 2,
+        "values": [
+          "fencing"
+        ]
+      },
+      {
+        "count": 1,
+        "values": [
+          "high jump"
+        ]
+      },
+      {
+        "count": 1,
+        "values": [
+          "sky-diving"
+        ]
+      },
+      {
+        "count": 1,
+        "values": [
+          "snowboard"
+        ]
+      },
+      {
+        "count": 1,
+        "values": [
+          "swimming"
+        ]
+      },
+      {
+        "count": 1,
+        "values": [
+          "tennis"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "r1q10",
+    "question": "Name something people might turn their garage into.",
+    "total": 81,
+    "answers": [
+      {
+        "count": 29,
+        "values": [
+          "party room",
+          "family room",
+          "movie theater",
+          "work out room",
+          "garden",
+          "weight room",
+          "courtyard",
+          "game room",
+          "room",
+          "yard",
+          "play room",
+          "gym",
+          "pool",
+          "games room"
+        ]
+      },
+      {
+        "count": 17,
+        "values": [
+          "restaurant",
+          "shop",
+          "business",
+          "office",
+          "carwash",
+          "garage sale",
+          "store",
+          "thrift store",
+          "garage sales",
+          "car wash"
+        ]
+      },
+      {
+        "count": 11,
+        "values": [
+          "workshop",
+          "a studio",
+          "studio"
+        ]
+      },
+      {
+        "count": 10,
+        "values": [
+          "cinema",
+          "tavern",
+          "a tavern",
+          "bar",
+          "bowling alley",
+          "pub"
+        ]
+      },
+      {
+        "count": 8,
+        "values": [
+          "man cave",
+          "bedroom",
+          "home"
+        ]
+      },
+      {
+        "count": 6,
+        "values": [
+          "storage",
+          "warehouse",
+          "tools",
+          "bikes"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "r1q11",
+    "question": "Name something that keeps children safe.",
+    "total": 97,
+    "answers": [
+      {
+        "count": 40,
+        "values": [
+          "seatbelt",
+          "helmet",
+          "seat belt",
+          "car seat",
+          "safety belt",
+          "belt",
+          "seat belts",
+          "car children chair"
+        ]
+      },
+      {
+        "count": 14,
+        "values": [
+          "parents",
+          "people",
+          "the mom",
+          "baby sitter",
+          "supervision",
+          "kindergarten",
+          "parental supervision"
+        ]
+      },
+      {
+        "count": 10,
+        "values": [
+          "police",
+          "911"
+        ]
+      },
+      {
+        "count": 8,
+        "values": [
+          "cot",
+          "teddy",
+          "cradle",
+          "pillow",
+          "baby bed",
+          "crib",
+          "toys"
+        ]
+      },
+      {
+        "count": 7,
+        "values": [
+          "fence",
+          "corral",
+          "locks",
+          "railings",
+          "railing",
+          "doors"
+        ]
+      },
+      {
+        "count": 7,
+        "values": [
+          "watch out",
+          "save life",
+          "watch",
+          "stranger danger",
+          "sleep",
+          "vegetables",
+          "rules"
+        ]
+      },
+      {
+        "count": 5,
+        "values": [
+          "coats",
+          "diapers",
+          "clothes",
+          "baby bottles"
+        ]
+      },
+      {
+        "count": 4,
+        "values": [
+          "doctor",
+          "medicine",
+          "vaccines"
+        ]
+      },
+      {
+        "count": 1,
+        "values": [
+          "cameras"
+        ]
+      },
+      {
+        "count": 1,
+        "values": [
+          "walker"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "r1q12",
+    "question": "Name somewhere that has a pole.",
+    "total": 90,
+    "answers": [
+      {
+        "count": 56,
+        "values": [
+          "the streets",
+          "traffic light",
+          "new york city",
+          "the street",
+          "avenues",
+          "streets",
+          "electric fences",
+          "sidewalk",
+          "square",
+          "street",
+          "corner",
+          "corner of avenue",
+          "new york",
+          "highway",
+          "parking lot",
+          "avenue"
+        ]
+      },
+      {
+        "count": 12,
+        "values": [
+          "movie theater",
+          "nightclub",
+          "strip club",
+          "bar",
+          "night club",
+          "striptease",
+          "disco",
+          "striptease club"
+        ]
+      },
+      {
+        "count": 7,
+        "values": [
+          "north pole",
+          "the north pole"
+        ]
+      },
+      {
+        "count": 4,
+        "values": [
+          "courtyard",
+          "wall",
+          "my wall"
+        ]
+      },
+      {
+        "count": 3,
+        "values": [
+          "flag pole",
+          "flag"
+        ]
+      },
+      {
+        "count": 3,
+        "values": [
+          "the park",
+          "park"
+        ]
+      },
+      {
+        "count": 3,
+        "values": [
+          "golf course",
+          "soccer field",
+          "stadium"
+        ]
+      },
+      {
+        "count": 2,
+        "values": [
+          "fire station"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "r1q14",
+    "question": "Name something that gets caught in your hair.",
+    "total": 96,
+    "answers": [
+      {
+        "count": 23,
+        "values": [
+          "chewing gum",
+          "bubble gum",
+          "gum"
+        ]
+      },
+      {
+        "count": 21,
+        "values": [
+          "hair comb",
+          "comb",
+          "brush hair",
+          "brush"
+        ]
+      },
+      {
+        "count": 16,
+        "values": [
+          "band",
+          "earring",
+          "cap",
+          "chain",
+          "hooks",
+          "hair hook",
+          "glasses",
+          "gripper",
+          "hook",
+          "necklace",
+          "headband"
+        ]
+      },
+      {
+        "count": 10,
+        "values": [
+          "lice",
+          "bugs",
+          "fleas",
+          "louse",
+          "bee",
+          "lies"
+        ]
+      },
+      {
+        "count": 10,
+        "values": [
+          "dust",
+          "dirt",
+          "powder",
+          "smoke",
+          "sand",
+          "snow"
+        ]
+      },
+      {
+        "count": 7,
+        "values": [
+          "a leaf",
+          "leaves",
+          "leaf"
+        ]
+      },
+      {
+        "count": 6,
+        "values": [
+          "dandruff"
+        ]
+      },
+      {
+        "count": 1,
+        "values": [
+          "fingers"
+        ]
+      },
+      {
+        "count": 1,
+        "values": [
+          "thread"
+        ]
+      },
+      {
+        "count": 1,
+        "values": [
+          "trash"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "r1q16",
+    "question": "Name a piece of equipment that you are likely to find at your office and not at home?",
+    "total": 98,
+    "answers": [
+      {
+        "count": 37,
+        "values": [
+          "photocopier",
+          "copier",
+          "fax machine",
+          "fax",
+          "copiers",
+          "multifunction printer",
+          "printer"
+        ]
+      },
+      {
+        "count": 15,
+        "values": [
+          "file cabinet",
+          "desk",
+          "desks",
+          "office cabinets",
+          "safe"
+        ]
+      },
+      {
+        "count": 13,
+        "values": [
+          "pc",
+          "my computer",
+          "server",
+          "computer",
+          "laptop",
+          "internet switch"
+        ]
+      },
+      {
+        "count": 11,
+        "values": [
+          "clips",
+          "clip",
+          "electric stapler",
+          "stapler",
+          "staples"
+        ]
+      },
+      {
+        "count": 10,
+        "values": [
+          "calculator",
+          "pen",
+          "pencil",
+          "files",
+          "archive",
+          "notebooks"
+        ]
+      },
+      {
+        "count": 5,
+        "values": [
+          "automatic drip coffee makers",
+          "paper shredder",
+          "vending machine",
+          "microwave",
+          "business telephone system"
+        ]
+      },
+      {
+        "count": 4,
+        "values": [
+          "typewriter"
+        ]
+      },
+      {
+        "count": 2,
+        "values": [
+          "soccer",
+          "chess"
+        ]
+      },
+      {
+        "count": 1,
+        "values": [
+          "security system"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "r1q17",
+    "question": "Name something that an athelete would not keep in her refrigerator.",
+    "total": 91,
+    "answers": [
+      {
+        "count": 36,
+        "values": [
+          "fries",
+          "chocolate",
+          "cake",
+          "pork belly",
+          "fats",
+          "pizza",
+          "hamburger",
+          "pork",
+          "a hamburger",
+          "junk food",
+          "ice cream",
+          "candies",
+          "oil",
+          "chicken nuggets",
+          "sweetmeats",
+          "pie",
+          "cheeseburger",
+          "mayonnaise",
+          "burgers",
+          "bread",
+          "burger"
+        ]
+      },
+      {
+        "count": 24,
+        "values": [
+          "sports bra",
+          "gloves",
+          "shoes",
+          "shoe",
+          "uniform",
+          "clothes",
+          "socks",
+          "underwear",
+          "shirts",
+          "sneaker",
+          "footwear"
+        ]
+      },
+      {
+        "count": 24,
+        "values": [
+          "soda",
+          "soda pop",
+          "coffee",
+          "coke",
+          "cocacola",
+          "alcohol",
+          "alcoholic beverages",
+          "liqueur",
+          "beer"
+        ]
+      },
+      {
+        "count": 7,
+        "values": [
+          "handbag",
+          "bat",
+          "ball",
+          "medal",
+          "medals",
+          "tennis",
+          "trophies"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "r1q18",
+    "question": "Name an item of clothing that you would not lend to someone.",
+    "total": 97,
+    "answers": [
+      {
+        "count": 84,
+        "values": [
+          "underpants",
+          "boxers",
+          "lingerie",
+          "panties",
+          "boxer",
+          "underpant",
+          "breeches",
+          "underwear",
+          "support",
+          "pants",
+          "brassiere",
+          "pantyhose",
+          "bikini",
+          "bra",
+          "briefs",
+          "panty",
+          "bras"
+        ]
+      },
+      {
+        "count": 5,
+        "values": [
+          "sweater",
+          "shirt"
+        ]
+      },
+      {
+        "count": 5,
+        "values": [
+          "sock",
+          "socks"
+        ]
+      },
+      {
+        "count": 3,
+        "values": [
+          "watch",
+          "tie",
+          "sunglasses"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "r1q19",
+    "question": "Name a cause you are likely to donate to.",
+    "total": 93,
+    "answers": [
+      {
+        "count": 34,
+        "values": [
+          "fight against cancer",
+          "kids with cancer",
+          "people with cancer",
+          "breast cancer",
+          "person with cancer",
+          "cancer cure",
+          "cancer",
+          "cancer research"
+        ]
+      },
+      {
+        "count": 16,
+        "values": [
+          "children poverty",
+          "teleton",
+          "children with autism",
+          "homeless children",
+          "kids from the street",
+          "children with cancer",
+          "hungry kids",
+          "poor kids",
+          "kids in africa",
+          "orphans",
+          "children"
+        ]
+      },
+      {
+        "count": 10,
+        "values": [
+          "help people",
+          "hungry",
+          "people affected by war",
+          "refugees",
+          "malnutrition",
+          "homeless",
+          "solidarity",
+          "food",
+          "poverty"
+        ]
+      },
+      {
+        "count": 7,
+        "values": [
+          "american red cross",
+          "red cross",
+          "blood"
+        ]
+      },
+      {
+        "count": 7,
+        "values": [
+          "charity"
+        ]
+      },
+      {
+        "count": 6,
+        "values": [
+          "dead",
+          "death",
+          "aids",
+          "aids victims"
+        ]
+      },
+      {
+        "count": 4,
+        "values": [
+          "family emergency",
+          "elders",
+          "family"
+        ]
+      },
+      {
+        "count": 4,
+        "values": [
+          "climate warming",
+          "greenpeace",
+          "charity in natural disasters",
+          "earthquake"
+        ]
+      },
+      {
+        "count": 3,
+        "values": [
+          "animal protection",
+          "dog's rescue",
+          "protect animals"
+        ]
+      },
+      {
+        "count": 2,
+        "values": [
+          "god",
+          "gospel"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "r1q20",
+    "question": "Name something they give away free to attract customers to a store.",
+    "total": 95,
+    "answers": [
+      {
+        "count": 34,
+        "values": [
+          "sweet",
+          "food samples",
+          "candy",
+          "appetizer",
+          "cake",
+          "hotdogs",
+          "cookies",
+          "food",
+          "sausages",
+          "candies"
+        ]
+      },
+      {
+        "count": 26,
+        "values": [
+          "sample",
+          "tests",
+          "free trial",
+          "products",
+          "free examples",
+          "free samples",
+          "samples"
+        ]
+      },
+      {
+        "count": 14,
+        "values": [
+          "gift card",
+          "tickets",
+          "purchase coupons",
+          "discount",
+          "coupons",
+          "coupon",
+          "offers",
+          "discount coupons"
+        ]
+      },
+      {
+        "count": 7,
+        "values": [
+          "water",
+          "juice",
+          "coffee"
+        ]
+      },
+      {
+        "count": 5,
+        "values": [
+          "advertising flyers",
+          "signs",
+          "brochures",
+          "calendar"
+        ]
+      },
+      {
+        "count": 4,
+        "values": [
+          "fragrance",
+          "scent"
+        ]
+      },
+      {
+        "count": 4,
+        "values": [
+          "plastic bags",
+          "pen",
+          "tshirts",
+          "toys"
+        ]
+      },
+      {
+        "count": 1,
+        "values": [
+          "an iphone"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "r2q3",
+    "question": "Name a popular dish made with cheese.",
+    "total": 96,
+    "answers": [
+      {
+        "count": 27,
+        "values": [
+          "pizza"
+        ]
+      },
+      {
+        "count": 25,
+        "values": [
+          "mac and cheese",
+          "mac n cheese",
+          "macaroni",
+          "mac & cheese",
+          "macaroni with three cheeses",
+          "macaroni and cheese",
+          "cheeseburger",
+          "beer mac n cheese",
+          "macaroni with cheeses",
+          "arizona cheese crisp"
+        ]
+      },
+      {
+        "count": 11,
+        "values": [
+          "hamburger",
+          "hot dog",
+          "reuben sandwich",
+          "cheese burger",
+          "cheese bread",
+          "bread with cheese",
+          "burger"
+        ]
+      },
+      {
+        "count": 9,
+        "values": [
+          "pasty",
+          "cheesecake",
+          "cheese cake"
+        ]
+      },
+      {
+        "count": 8,
+        "values": [
+          "pasta",
+          "lasagna",
+          "spaghetti"
+        ]
+      },
+      {
+        "count": 3,
+        "values": [
+          "fondue"
+        ]
+      },
+      {
+        "count": 2,
+        "values": [
+          "cachapa"
+        ]
+      },
+      {
+        "count": 2,
+        "values": [
+          "nachos"
+        ]
+      },
+      {
+        "count": 2,
+        "values": [
+          "quesadilla"
+        ]
+      },
+      {
+        "count": 1,
+        "values": [
+          "aligot"
+        ]
+      },
+      {
+        "count": 1,
+        "values": [
+          "arepa"
+        ]
+      },
+      {
+        "count": 1,
+        "values": [
+          "cheese crisp"
+        ]
+      },
+      {
+        "count": 1,
+        "values": [
+          "cheese noodles"
+        ]
+      },
+      {
+        "count": 1,
+        "values": [
+          "ricotta"
+        ]
+      },
+      {
+        "count": 1,
+        "values": [
+          "tartiflette"
+        ]
+      },
+      {
+        "count": 1,
+        "values": [
+          "cheese sticks"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "r2q4",
+    "question": "Name a reason why someone would wear gloves.",
+    "total": 95,
+    "answers": [
+      {
+        "count": 38,
+        "values": [
+          "grabbing something hot",
+          "hot",
+          "cold",
+          "cook",
+          "cool",
+          "not get burned",
+          "very cold",
+          "it's cold outside",
+          "temperature",
+          "cold weather",
+          "shoveling snow",
+          "the cold",
+          "snow"
+        ]
+      },
+      {
+        "count": 12,
+        "values": [
+          "clean the house",
+          "wash dishes",
+          "cleaning",
+          "wash bathrooms",
+          "to wash",
+          "clean poop",
+          "scrub",
+          "pick up trash"
+        ]
+      },
+      {
+        "count": 10,
+        "values": [
+          "exam",
+          "to keep their hand cleans",
+          "operation",
+          "for operate",
+          "he is a nurse",
+          "germ",
+          "allergy",
+          "surgery",
+          "the germs"
+        ]
+      },
+      {
+        "count": 9,
+        "values": [
+          "to protect",
+          "hand care",
+          "to protect your hands",
+          "protection",
+          "protect my hands",
+          "take care of the hands"
+        ]
+      },
+      {
+        "count": 8,
+        "values": [
+          "touch dangerous substances",
+          "work",
+          "weld",
+          "to do a work",
+          "for work"
+        ]
+      },
+      {
+        "count": 7,
+        "values": [
+          "to do exercise",
+          "sports",
+          "fight",
+          "lifting weights",
+          "boxing"
+        ]
+      },
+      {
+        "count": 5,
+        "values": [
+          "not get dirty",
+          "not getting dirty",
+          "hard work",
+          "dirt",
+          "not to get dirty"
+        ]
+      },
+      {
+        "count": 3,
+        "values": [
+          "hygiene",
+          "they don't like touch things"
+        ]
+      },
+      {
+        "count": 2,
+        "values": [
+          "not to cut yourself",
+          "cutting down tree"
+        ]
+      },
+      {
+        "count": 1,
+        "values": [
+          "because it's cool"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "r2q5",
+    "question": "Name a sign that two people are friends.",
+    "total": 91,
+    "answers": [
+      {
+        "count": 35,
+        "values": [
+          "treatment",
+          "love",
+          "they smile",
+          "smiles",
+          "affected",
+          "regards",
+          "they hug",
+          "physical contact",
+          "hug",
+          "hugs",
+          "smile",
+          "giving kisses on the cheek",
+          "hug and laughs",
+          "kiss",
+          "fellowship",
+          "the way to treat"
+        ]
+      },
+      {
+        "count": 19,
+        "values": [
+          "confidence",
+          "loyalty",
+          "trust",
+          "they know each other secrets",
+          "confiance"
+        ]
+      },
+      {
+        "count": 12,
+        "values": [
+          "always seen together",
+          "hang out",
+          "they spend a lot of time together",
+          "hang out together",
+          "they are always together",
+          "time spent together",
+          "go out often",
+          "they go together",
+          "walk together",
+          "spending time together"
+        ]
+      },
+      {
+        "count": 12,
+        "values": [
+          "they talk a lot",
+          "they're talk even when they're on bathroom",
+          "they say hi to each other",
+          "they talk frequently",
+          "they talk a long time",
+          "talk too much",
+          "secrets are shared",
+          "the way to talk",
+          "talk",
+          "they talk everyday"
+        ]
+      },
+      {
+        "count": 4,
+        "values": [
+          "laughs",
+          "jokes",
+          "they tell jokes each other"
+        ]
+      },
+      {
+        "count": 3,
+        "values": [
+          "communication",
+          "calls"
+        ]
+      },
+      {
+        "count": 3,
+        "values": [
+          "greeting",
+          "handshakes"
+        ]
+      },
+      {
+        "count": 2,
+        "values": [
+          "they support each other",
+          "support"
+        ]
+      },
+      {
+        "count": 1,
+        "values": [
+          "when they treat well"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "r2q6",
+    "question": "Name something around the house that’s often replaced.",
+    "total": 98,
+    "answers": [
+      {
+        "count": 23,
+        "values": [
+          "lamps",
+          "light bulbs",
+          "glass light",
+          "lights bulbs"
+        ]
+      },
+      {
+        "count": 15,
+        "values": [
+          "paper",
+          "toilet paper",
+          "toothpaste",
+          "toothbrush",
+          "soap"
+        ]
+      },
+      {
+        "count": 9,
+        "values": [
+          "hose",
+          "bags",
+          "cleaning articles",
+          "brush",
+          "broom",
+          "garbage disposal"
+        ]
+      },
+      {
+        "count": 8,
+        "values": [
+          "food",
+          "vegetable",
+          "spices"
+        ]
+      },
+      {
+        "count": 8,
+        "values": [
+          "chairs",
+          "fridge",
+          "furniture"
+        ]
+      },
+      {
+        "count": 7,
+        "values": [
+          "carpet",
+          "blankets",
+          "curtains"
+        ]
+      },
+      {
+        "count": 5,
+        "values": [
+          "computer",
+          "tv",
+          "speaker",
+          "power strips"
+        ]
+      },
+      {
+        "count": 5,
+        "values": [
+          "grass",
+          "vase water",
+          "plants",
+          "flowers"
+        ]
+      },
+      {
+        "count": 4,
+        "values": [
+          "paint"
+        ]
+      },
+      {
+        "count": 4,
+        "values": [
+          "painting",
+          "wall painting"
+        ]
+      },
+      {
+        "count": 3,
+        "values": [
+          "ceramic",
+          "dishes"
+        ]
+      },
+      {
+        "count": 2,
+        "values": [
+          "batteries"
+        ]
+      },
+      {
+        "count": 2,
+        "values": [
+          "fence",
+          "door"
+        ]
+      },
+      {
+        "count": 1,
+        "values": [
+          "keys"
+        ]
+      },
+      {
+        "count": 1,
+        "values": [
+          "dog"
+        ]
+      },
+      {
+        "count": 1,
+        "values": [
+          "water filter"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "r2q7",
+    "question": "Name something parents tell their kids not to do",
+    "total": 95,
+    "answers": [
+      {
+        "count": 31,
+        "values": [
+          "jump on the beds",
+          "loudly",
+          "loud",
+          "do so loudly",
+          "waste food",
+          "run with scissors",
+          "jump on the bed",
+          "cry",
+          "jump",
+          "write on the walls",
+          "behave badly",
+          "take the parent's car",
+          "touch something",
+          "misbehave",
+          "antics",
+          "touch",
+          "play",
+          "take something",
+          "scream",
+          "disrespect",
+          "talk",
+          "play on the floor",
+          "break the rules"
+        ]
+      },
+      {
+        "count": 11,
+        "values": [
+          "consume drugs",
+          "drink alcohol",
+          "get high",
+          "smoke"
+        ]
+      },
+      {
+        "count": 11,
+        "values": [
+          "fight"
+        ]
+      },
+      {
+        "count": 9,
+        "values": [
+          "rob",
+          "kill",
+          "steal"
+        ]
+      },
+      {
+        "count": 9,
+        "values": [
+          "run in circles",
+          "run"
+        ]
+      },
+      {
+        "count": 8,
+        "values": [
+          "lie"
+        ]
+      },
+      {
+        "count": 4,
+        "values": [
+          "say bad words",
+          "bad words",
+          "tell bad words"
+        ]
+      },
+      {
+        "count": 4,
+        "values": [
+          "talk to strangers"
+        ]
+      },
+      {
+        "count": 3,
+        "values": [
+          "cross the street alone",
+          "go to the street",
+          "go outside alone"
+        ]
+      },
+      {
+        "count": 2,
+        "values": [
+          "see pornography",
+          "have sex"
+        ]
+      },
+      {
+        "count": 1,
+        "values": [
+          "have a boyfriend"
+        ]
+      },
+      {
+        "count": 1,
+        "values": [
+          "be gay"
+        ]
+      },
+      {
+        "count": 1,
+        "values": [
+          "sleep so much"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "r2q8",
+    "question": "Name a job where you have to be awake at night.",
+    "total": 98,
+    "answers": [
+      {
+        "count": 63,
+        "values": [
+          "watchmen",
+          "watchers",
+          "watchman",
+          "vigilant",
+          "security",
+          "escort",
+          "security guard",
+          "guard",
+          "keeper",
+          "vigilante"
+        ]
+      },
+      {
+        "count": 13,
+        "values": [
+          "emergency doctor",
+          "surgeon",
+          "nurse",
+          "doctor",
+          "pharmacist"
+        ]
+      },
+      {
+        "count": 8,
+        "values": [
+          "dj",
+          "bar",
+          "barman",
+          "bartender",
+          "bar's guard"
+        ]
+      },
+      {
+        "count": 6,
+        "values": [
+          "police"
+        ]
+      },
+      {
+        "count": 5,
+        "values": [
+          "bakery",
+          "fast food",
+          "mesonero",
+          "mcdonald"
+        ]
+      },
+      {
+        "count": 1,
+        "values": [
+          "air traffic operator"
+        ]
+      },
+      {
+        "count": 1,
+        "values": [
+          "programmer"
+        ]
+      },
+      {
+        "count": 1,
+        "values": [
+          "taxi"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "r2q9",
+    "question": "Name a complaint people have about their gym instructors.",
+    "total": 94,
+    "answers": [
+      {
+        "count": 41,
+        "values": [
+          "they are very strict",
+          "sweat",
+          "painful",
+          "fatigue",
+          "torture",
+          "strict",
+          "very strict",
+          "they are too bossy",
+          "very demanding",
+          "they are demanding",
+          "pain",
+          "too intense",
+          "shout",
+          "too demanding",
+          "a lot of exercise",
+          "they are very demanding",
+          "it hurts",
+          "overexertion",
+          "do it",
+          "very hard",
+          "scream",
+          "too hard",
+          "is very strict",
+          "hard work",
+          "performance",
+          "exercise",
+          "demanding",
+          "they are very hard"
+        ]
+      },
+      {
+        "count": 15,
+        "values": [
+          "insufficient attention",
+          "being boring",
+          "not receiving attention",
+          "schedule",
+          "time on phone",
+          "not attend",
+          "very fast",
+          "occupied",
+          "bad attention",
+          "lack attention",
+          "time",
+          "lack of attention",
+          "little interest"
+        ]
+      },
+      {
+        "count": 13,
+        "values": [
+          "they are very rude",
+          "disrespectful",
+          "rude",
+          "bullying",
+          "embittered",
+          "they are mean",
+          "rudeness",
+          "angry",
+          "fight",
+          "too rude"
+        ]
+      },
+      {
+        "count": 10,
+        "values": [
+          "fat",
+          "bad explanation of exercises",
+          "bad work",
+          "that are not taken care of as it should be",
+          "does not show the exercises the right way",
+          "bad training",
+          "lack of preparation",
+          "do not stretch well",
+          "they don't exercise"
+        ]
+      },
+      {
+        "count": 7,
+        "values": [
+          "they have a bad smell",
+          "they are touchy",
+          "touching",
+          "perverted",
+          "pedophiles",
+          "instructors touch too much",
+          "they are too close"
+        ]
+      },
+      {
+        "count": 3,
+        "values": [
+          "annoying",
+          "very annoying"
+        ]
+      },
+      {
+        "count": 1,
+        "values": [
+          "character"
+        ]
+      },
+      {
+        "count": 1,
+        "values": [
+          "clothing"
+        ]
+      },
+      {
+        "count": 1,
+        "values": [
+          "high pay"
+        ]
+      },
+      {
+        "count": 1,
+        "values": [
+          "food"
+        ]
+      },
+      {
+        "count": 1,
+        "values": [
+          "they are strong"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "r2q10",
+    "question": "Name something parents would criticize their children for having.",
+    "total": 85,
+    "answers": [
+      {
+        "count": 14,
+        "values": [
+          "marijuana",
+          "drug",
+          "drugs",
+          "smoke",
+          "beer"
+        ]
+      },
+      {
+        "count": 12,
+        "values": [
+          "spoiledness",
+          "badly bred",
+          "lie",
+          "bad habits",
+          "weakness",
+          "rudeness",
+          "sloth",
+          "selfishness",
+          "sleep",
+          "video games"
+        ]
+      },
+      {
+        "count": 11,
+        "values": [
+          "tattoo",
+          "long nails",
+          "clothes",
+          "style",
+          "tattoos",
+          "piercing"
+        ]
+      },
+      {
+        "count": 11,
+        "values": [
+          "expensive car",
+          "telephone",
+          "internet",
+          "more money",
+          "money",
+          "phone",
+          "expensive phone"
+        ]
+      },
+      {
+        "count": 10,
+        "values": [
+          "lack of time",
+          "hungry",
+          "lack of food",
+          "annoyance",
+          "shout",
+          "responsibility",
+          "having energy",
+          "maintenance",
+          "doctor",
+          "change diapers"
+        ]
+      },
+      {
+        "count": 9,
+        "values": [
+          "behavior",
+          "disobedient",
+          "disorder",
+          "disrespect",
+          "misbehavior",
+          "misbehave",
+          "that is bad behavior"
+        ]
+      },
+      {
+        "count": 5,
+        "values": [
+          "a firearm",
+          "guns",
+          "gun"
+        ]
+      },
+      {
+        "count": 4,
+        "values": [
+          "gay friends",
+          "bad friends",
+          "partners",
+          "couples"
+        ]
+      },
+      {
+        "count": 4,
+        "values": [
+          "their ways of thinking",
+          "divorce",
+          "children at an early age",
+          "gay"
+        ]
+      },
+      {
+        "count": 3,
+        "values": [
+          "bad grades",
+          "bad performance in school",
+          "bad vocabulary"
+        ]
+      },
+      {
+        "count": 2,
+        "values": [
+          "work",
+          "job"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "r2q11",
+    "question": "Name something people do with close friends that they wouldn't do with a stranger.",
+    "total": 97,
+    "answers": [
+      {
+        "count": 29,
+        "values": [
+          "hangout",
+          "walk",
+          "go to the movies",
+          "watch tv",
+          "watch movies",
+          "dance",
+          "party",
+          "go to friend's house",
+          "travel",
+          "go for a walk",
+          "play xbox",
+          "go on trips",
+          "watch netflix",
+          "go to the shopping",
+          "go to the disco",
+          "play",
+          "watch movie",
+          "gamble",
+          "go to a party"
+        ]
+      },
+      {
+        "count": 15,
+        "values": [
+          "have private conversations",
+          "talk about love",
+          "express your personal problems",
+          "tell secrets",
+          "vent their problems",
+          "talk about your relationships",
+          "tell your problems",
+          "share secrets",
+          "intimacy of secrets"
+        ]
+      },
+      {
+        "count": 14,
+        "values": [
+          "embrace",
+          "kiss",
+          "telling jokes",
+          "joke",
+          "hug",
+          "hugs",
+          "tease",
+          "touch"
+        ]
+      },
+      {
+        "count": 13,
+        "values": [
+          "drink a lot",
+          "drink a beer",
+          "eat",
+          "drink beers",
+          "drink",
+          "diner",
+          "eat together"
+        ]
+      },
+      {
+        "count": 8,
+        "values": [
+          "sleep together",
+          "sleep in the same room",
+          "speak freely"
+        ]
+      },
+      {
+        "count": 6,
+        "values": [
+          "talk"
+        ]
+      },
+      {
+        "count": 5,
+        "values": [
+          "cry",
+          "wear pajamas",
+          "fart",
+          "laugh"
+        ]
+      },
+      {
+        "count": 3,
+        "values": [
+          "have sex"
+        ]
+      },
+      {
+        "count": 2,
+        "values": [
+          "birthday"
+        ]
+      },
+      {
+        "count": 1,
+        "values": [
+          "lend money"
+        ]
+      },
+      {
+        "count": 1,
+        "values": [
+          "run"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "r2q12",
+    "question": "Name something people might buy for a house that they would not buy for an apartment.",
+    "total": 87,
+    "answers": [
+      {
+        "count": 19,
+        "values": [
+          "a tree",
+          "garden supplies",
+          "trees",
+          "gardening tools",
+          "tree for yourself",
+          "pruner",
+          "plants",
+          "garden",
+          "have a garden",
+          "a watering can for the garden",
+          "lawn mower"
+        ]
+      },
+      {
+        "count": 19,
+        "values": [
+          "water tank",
+          "tool",
+          "tank",
+          "pool",
+          "a pool"
+        ]
+      },
+      {
+        "count": 11,
+        "values": [
+          "furniture",
+          "carpet",
+          "chairs",
+          "chimney",
+          "doorbell",
+          "bed"
+        ]
+      },
+      {
+        "count": 11,
+        "values": [
+          "garage things",
+          "car",
+          "a car for my garage",
+          "a garage door",
+          "garage door",
+          "broom",
+          "garage"
+        ]
+      },
+      {
+        "count": 11,
+        "values": [
+          "dog pound",
+          "kennel",
+          "pets",
+          "pet",
+          "dog"
+        ]
+      },
+      {
+        "count": 7,
+        "values": [
+          "piano",
+          "outdoor couches",
+          "bicycle",
+          "couch",
+          "a swing",
+          "trampoline",
+          "football goals"
+        ]
+      },
+      {
+        "count": 4,
+        "values": [
+          "barbecue grill",
+          "barbecue",
+          "grill"
+        ]
+      },
+      {
+        "count": 4,
+        "values": [
+          "courtyard",
+          "portal",
+          "land",
+          "roof"
+        ]
+      },
+      {
+        "count": 1,
+        "values": [
+          "assurance"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "r2q14",
+    "question": "Instead of going to college, name something a person might do after high school.",
+    "total": 94,
+    "answers": [
+      {
+        "count": 68,
+        "values": [
+          "labor",
+          "work",
+          "to work",
+          "get a job",
+          "take a job",
+          "woked",
+          "working",
+          "start working",
+          "to the job",
+          "job",
+          "jobs",
+          "work at a fast food restaurant",
+          "start to work"
+        ]
+      },
+      {
+        "count": 10,
+        "values": [
+          "go to the movies",
+          "enjoy",
+          "play soccer",
+          "sport",
+          "sports",
+          "drink alcohol",
+          "play"
+        ]
+      },
+      {
+        "count": 5,
+        "values": [
+          "summer course",
+          "online course",
+          "courses",
+          "course"
+        ]
+      },
+      {
+        "count": 3,
+        "values": [
+          "sleep"
+        ]
+      },
+      {
+        "count": 3,
+        "values": [
+          "travel"
+        ]
+      },
+      {
+        "count": 2,
+        "values": [
+          "study"
+        ]
+      },
+      {
+        "count": 2,
+        "values": [
+          "serve your country",
+          "military"
+        ]
+      },
+      {
+        "count": 1,
+        "values": [
+          "start a business"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "r2q15",
+    "question": "Name something that people often remember for a long time, even when they get old.",
+    "total": 95,
+    "answers": [
+      {
+        "count": 30,
+        "values": [
+          "the first person they fell in love",
+          "first kiss",
+          "love",
+          "wedding",
+          "first time something happened",
+          "first love",
+          "first time",
+          "love of his life",
+          "lose virginity",
+          "one love",
+          "a kiss"
+        ]
+      },
+      {
+        "count": 20,
+        "values": [
+          "mother",
+          "parents",
+          "family members",
+          "when a son is born",
+          "family",
+          "pets",
+          "wife",
+          "sons",
+          "friends",
+          "relations",
+          "grandmother"
+        ]
+      },
+      {
+        "count": 14,
+        "values": [
+          "name of family",
+          "names",
+          "age",
+          "your age",
+          "name"
+        ]
+      },
+      {
+        "count": 12,
+        "values": [
+          "childhood",
+          "best childhood moments",
+          "memories of childness",
+          "children trauma"
+        ]
+      },
+      {
+        "count": 6,
+        "values": [
+          "birthday"
+        ]
+      },
+      {
+        "count": 5,
+        "values": [
+          "happy moment",
+          "travels",
+          "happy moments",
+          "travel"
+        ]
+      },
+      {
+        "count": 2,
+        "values": [
+          "bad experiences",
+          "accidents"
+        ]
+      },
+      {
+        "count": 2,
+        "values": [
+          "youth"
+        ]
+      },
+      {
+        "count": 1,
+        "values": [
+          "achievements"
+        ]
+      },
+      {
+        "count": 1,
+        "values": [
+          "graduation day"
+        ]
+      },
+      {
+        "count": 1,
+        "values": [
+          "anniversaries"
+        ]
+      },
+      {
+        "count": 1,
+        "values": [
+          "heat"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "r2q18",
+    "question": "Name something that happens in real life but never makes the news.",
+    "total": 94,
+    "answers": [
+      {
+        "count": 49,
+        "values": [
+          "neighbor fights",
+          "amusement park accidents",
+          "dog fights",
+          "verbal abuse",
+          "war",
+          "masacre",
+          "fight",
+          "human traffic",
+          "choked person with food",
+          "violations",
+          "experiences of the most unfortunate",
+          "abusing children",
+          "drug addicts",
+          "death of a dog",
+          "thefts",
+          "car crash",
+          "prostitution",
+          "assaults",
+          "cheating",
+          "deaths",
+          "poor",
+          "scams",
+          "when someone gets hurt",
+          "corruption",
+          "burglaries",
+          "family quarrels",
+          "the death of a pet",
+          "los muertos",
+          "abuse",
+          "diseases",
+          "problems",
+          "government corruption",
+          "murders",
+          "drunkenness",
+          "protest",
+          "animal abuse",
+          "mass animal deaths",
+          "police brutality",
+          "to die",
+          "sexual harassment",
+          "massacres",
+          "drugs",
+          "violence",
+          "probably, some deaths",
+          "abortions"
+        ]
+      },
+      {
+        "count": 20,
+        "values": [
+          "gardening",
+          "work",
+          "sun",
+          "a person breathing",
+          "go to the bathroom",
+          "buy food",
+          "drink water",
+          "birthday party",
+          "childhood of children",
+          "children participating in school plays",
+          "sleeping people",
+          "social events",
+          "fallen tree",
+          "sleep",
+          "eating",
+          "education"
+        ]
+      },
+      {
+        "count": 9,
+        "values": [
+          "everyone is happy",
+          "awards",
+          "someone helping another person",
+          "people fall in love with dogs",
+          "people with different opinions being kind",
+          "my success",
+          "find money in the street",
+          "people doing good things",
+          "miracles"
+        ]
+      },
+      {
+        "count": 9,
+        "values": [
+          "groupsex",
+          "sex",
+          "marriage",
+          "sexual intercourse",
+          "sexual act",
+          "lose virginity"
+        ]
+      },
+      {
+        "count": 4,
+        "values": [
+          "amazon scam",
+          "a child took a tooth",
+          "a baby crying",
+          "stubbing your toe"
+        ]
+      },
+      {
+        "count": 3,
+        "values": [
+          "aliens",
+          "exorcisms",
+          "ghosts"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "r2q20",
+    "question": "Name something at the store you would find on the same aisle as cereal.",
+    "total": 96,
+    "answers": [
+      {
+        "count": 39,
+        "values": [
+          "candy",
+          "cookes",
+          "cookies",
+          "galletas"
+        ]
+      },
+      {
+        "count": 26,
+        "values": [
+          "milk",
+          "milk powder"
+        ]
+      },
+      {
+        "count": 13,
+        "values": [
+          "grains",
+          "oat",
+          "oatmeal",
+          "oats"
+        ]
+      },
+      {
+        "count": 3,
+        "values": [
+          "bread"
+        ]
+      },
+      {
+        "count": 3,
+        "values": [
+          "nuts",
+          "seeds"
+        ]
+      },
+      {
+        "count": 2,
+        "values": [
+          "chocolate"
+        ]
+      },
+      {
+        "count": 2,
+        "values": [
+          "nutritional bars",
+          "protein bars"
+        ]
+      },
+      {
+        "count": 2,
+        "values": [
+          "spoons",
+          "signs"
+        ]
+      },
+      {
+        "count": 2,
+        "values": [
+          "doritos",
+          "snack"
+        ]
+      },
+      {
+        "count": 2,
+        "values": [
+          "deodorant",
+          "toothpaste"
+        ]
+      },
+      {
+        "count": 1,
+        "values": [
+          "mayonnaise"
+        ]
+      },
+      {
+        "count": 1,
+        "values": [
+          "salad"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "r2q21",
+    "question": "Name something you need to make a pizza.",
+    "total": 98,
+    "answers": [
+      {
+        "count": 47,
+        "values": [
+          "cheese",
+          "cheddar",
+          "chess"
+        ]
+      },
+      {
+        "count": 32,
+        "values": [
+          "wheat flour",
+          "flour",
+          "dough"
+        ]
+      },
+      {
+        "count": 13,
+        "values": [
+          "tomato",
+          "tomatoes",
+          "tomato sauce",
+          "salsa",
+          "sauce"
+        ]
+      },
+      {
+        "count": 2,
+        "values": [
+          "pepperoni"
+        ]
+      },
+      {
+        "count": 1,
+        "values": [
+          "butter"
+        ]
+      },
+      {
+        "count": 1,
+        "values": [
+          "ham"
+        ]
+      },
+      {
+        "count": 1,
+        "values": [
+          "pasta"
+        ]
+      },
+      {
+        "count": 1,
+        "values": [
+          "yeast"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "r2q23",
+    "question": "Name a word you hear almost every coach say at a high school football game.",
+    "total": 92,
+    "answers": [
+      {
+        "count": 29,
+        "values": [
+          "activate",
+          "attack",
+          "force",
+          "advance",
+          "cheer up",
+          "go ahead",
+          "go"
+        ]
+      },
+      {
+        "count": 26,
+        "values": [
+          "hurry",
+          "quick",
+          "run",
+          "more energy",
+          "to run",
+          "to win",
+          "to play",
+          "faster!"
+        ]
+      },
+      {
+        "count": 12,
+        "values": [
+          "let's go team",
+          "go team",
+          "let's go",
+          "we will win",
+          "good game",
+          "we did well, come on",
+          "good job",
+          "you can do it",
+          "let's go guys"
+        ]
+      },
+      {
+        "count": 8,
+        "values": [
+          "come on"
+        ]
+      },
+      {
+        "count": 5,
+        "values": [
+          "defending",
+          "defender",
+          "defense"
+        ]
+      },
+      {
+        "count": 5,
+        "values": [
+          "outside",
+          "pass the ball",
+          "pass it",
+          "kick",
+          "mas fuerte"
+        ]
+      },
+      {
+        "count": 3,
+        "values": [
+          "nice bro",
+          "touchdown"
+        ]
+      },
+      {
+        "count": 2,
+        "values": [
+          "fault",
+          "referee"
+        ]
+      },
+      {
+        "count": 2,
+        "values": [
+          "goal"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "r2q25",
+    "question": "Name a reason why a person might prefer to own a cat over a dog.",
+    "total": 92,
+    "answers": [
+      {
+        "count": 22,
+        "values": [
+          "they are more quiet",
+          "dogs are friendly",
+          "quiet",
+          "more calm",
+          "tranquility",
+          "they are calmer",
+          "dogs have too much energy",
+          "they don't bark",
+          "less noisy",
+          "more quiet",
+          "noise",
+          "barking",
+          "more order",
+          "they're quiet",
+          "reduce stress"
+        ]
+      },
+      {
+        "count": 17,
+        "values": [
+          "because cats are less messy",
+          "they can bathe alone",
+          "cat doesn't piss everywhere",
+          "they bury their poop",
+          "they are more neat",
+          "they don't need take a shower",
+          "they are cleaner",
+          "clean",
+          "neat",
+          "bath"
+        ]
+      },
+      {
+        "count": 12,
+        "values": [
+          "small",
+          "size",
+          "the size",
+          "their smaller",
+          "size men",
+          "the are smaller",
+          "for its size",
+          "smaller"
+        ]
+      },
+      {
+        "count": 9,
+        "values": [
+          "they're adorable",
+          "meow",
+          "fluffiness",
+          "love",
+          "empathy",
+          "cats are cute",
+          "cute",
+          "the cats are cuter",
+          "her fur"
+        ]
+      },
+      {
+        "count": 8,
+        "values": [
+          "affected",
+          "allergies"
+        ]
+      },
+      {
+        "count": 7,
+        "values": [
+          "they eat mice",
+          "cats are not friendly",
+          "cats are more disastrous",
+          "cats hunt mice",
+          "to eat mice",
+          "mice"
+        ]
+      },
+      {
+        "count": 4,
+        "values": [
+          "freedom",
+          "they are more independent",
+          "independent",
+          "they are more independence"
+        ]
+      },
+      {
+        "count": 3,
+        "values": [
+          "you don't have to take them out for a walk",
+          "don't have to take it outside to use the bathroom",
+          "don't need to be taken for a walk"
+        ]
+      },
+      {
+        "count": 3,
+        "values": [
+          "they are clever",
+          "superior intelligence",
+          "attention"
+        ]
+      },
+      {
+        "count": 2,
+        "values": [
+          "food",
+          "eat little"
+        ]
+      },
+      {
+        "count": 2,
+        "values": [
+          "loyalty",
+          "partner"
+        ]
+      },
+      {
+        "count": 1,
+        "values": [
+          "good conduct"
+        ]
+      },
+      {
+        "count": 1,
+        "values": [
+          "gusto personal"
+        ]
+      },
+      {
+        "count": 1,
+        "values": [
+          "good smell"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "r2q26",
+    "question": "Name an animal that someone might teach to do tricks.",
+    "total": 101,
+    "answers": [
+      {
+        "count": 87,
+        "values": [
+          "dogs",
+          "dog"
+        ]
+      },
+      {
+        "count": 8,
+        "values": [
+          "monkeys",
+          "monkey"
+        ]
+      },
+      {
+        "count": 2,
+        "values": [
+          "dolphin",
+          "dolphins"
+        ]
+      },
+      {
+        "count": 2,
+        "values": [
+          "parrot"
+        ]
+      },
+      {
+        "count": 2,
+        "values": [
+          "tiger",
+          "tigers"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "r2q27",
+    "question": "Name something people do while getting checked by their dentist.",
+    "total": 92,
+    "answers": [
+      {
+        "count": 23,
+        "values": [
+          "open their mouth",
+          "open the mouth",
+          "spit",
+          "open mouth",
+          "move feet",
+          "move"
+        ]
+      },
+      {
+        "count": 21,
+        "values": [
+          "rest well",
+          "laying down",
+          "rest",
+          "close the eyes",
+          "breathe",
+          "blink",
+          "close eyes",
+          "smile",
+          "stay calm",
+          "sleep",
+          "close his eyes",
+          "relax",
+          "he sleeps"
+        ]
+      },
+      {
+        "count": 15,
+        "values": [
+          "think",
+          "read",
+          "pray",
+          "thinking and close eyes"
+        ]
+      },
+      {
+        "count": 10,
+        "values": [
+          "talking about their life",
+          "chatting",
+          "talk",
+          "to complain"
+        ]
+      },
+      {
+        "count": 9,
+        "values": [
+          "cry about it",
+          "cry",
+          "pain",
+          "yell",
+          "scream",
+          "be afraid",
+          "get nervous",
+          "worried"
+        ]
+      },
+      {
+        "count": 6,
+        "values": [
+          "cell phone",
+          "check phone",
+          "check the cell phone",
+          "use their phone",
+          "check mentions on social medias",
+          "use the phone"
+        ]
+      },
+      {
+        "count": 4,
+        "values": [
+          "seated",
+          "get bored",
+          "wait"
+        ]
+      },
+      {
+        "count": 3,
+        "values": [
+          "watch tv",
+          "look at the lamp",
+          "see the ceiling"
+        ]
+      },
+      {
+        "count": 1,
+        "values": [
+          "ahhhh"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "r2q30",
+    "question": "Name a reason why someone might have to pull off to the side of the road while driving.",
+    "total": 94,
+    "answers": [
+      {
+        "count": 28,
+        "values": [
+          "cars",
+          "for a tire",
+          "engine shuts down",
+          "rims",
+          "check the engine",
+          "to check the wheels",
+          "lose tire",
+          "the tire deflates",
+          "car noises",
+          "car breakdown",
+          "car failure",
+          "car overheating",
+          "flat tire",
+          "broken light",
+          "tire explode",
+          "don't have the wheels",
+          "engine overheating",
+          "fault",
+          "damaged rubber",
+          "spike rim",
+          "rubber prick",
+          "spiky rubber",
+          "wheel",
+          "tire"
+        ]
+      },
+      {
+        "count": 15,
+        "values": [
+          "a call",
+          "answer call",
+          "cell phone",
+          "make a call",
+          "call",
+          "talking on phone",
+          "to take a call",
+          "to make a call",
+          "speech",
+          "phone call",
+          "answer a call",
+          "phone"
+        ]
+      },
+      {
+        "count": 12,
+        "values": [
+          "car accident",
+          "accident",
+          "accidents"
+        ]
+      },
+      {
+        "count": 10,
+        "values": [
+          "want to urinate",
+          "go to the bathroom",
+          "to take a pis",
+          "to urinate",
+          "pee",
+          "get down to pee",
+          "to pee",
+          "needs"
+        ]
+      },
+      {
+        "count": 6,
+        "values": [
+          "police",
+          "speeding",
+          "when the cops order to stop"
+        ]
+      },
+      {
+        "count": 3,
+        "values": [
+          "for an emergency",
+          "an emergency",
+          "when an ambulance passes"
+        ]
+      },
+      {
+        "count": 3,
+        "values": [
+          "there is a cow on the road",
+          "peaton",
+          "deer"
+        ]
+      },
+      {
+        "count": 3,
+        "values": [
+          "fall sleep",
+          "wanting to sleep",
+          "feeling sleepy"
+        ]
+      },
+      {
+        "count": 2,
+        "values": [
+          "drunk",
+          "drunk driving"
+        ]
+      },
+      {
+        "count": 2,
+        "values": [
+          "help",
+          "para ayudar"
+        ]
+      },
+      {
+        "count": 2,
+        "values": [
+          "kids"
+        ]
+      },
+      {
+        "count": 1,
+        "values": [
+          "read a map"
+        ]
+      },
+      {
+        "count": 1,
+        "values": [
+          "to eat"
+        ]
+      },
+      {
+        "count": 1,
+        "values": [
+          "forget something"
+        ]
+      },
+      {
+        "count": 1,
+        "values": [
+          "gasoline"
+        ]
+      },
+      {
+        "count": 1,
+        "values": [
+          "to shit"
+        ]
+      },
+      {
+        "count": 1,
+        "values": [
+          "traffic"
+        ]
+      },
+      {
+        "count": 1,
+        "values": [
+          "for a traffic light"
+        ]
+      },
+      {
+        "count": 1,
+        "values": [
+          "want to vomit"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "r2q31",
+    "question": "Besides birds, name a pet people keep in an cage.",
+    "total": 98,
+    "answers": [
+      {
+        "count": 40,
+        "values": [
+          "hámster",
+          "hamsters",
+          "hamster",
+          "hanters"
+        ]
+      },
+      {
+        "count": 14,
+        "values": [
+          "monkeys",
+          "monkey"
+        ]
+      },
+      {
+        "count": 11,
+        "values": [
+          "rabbit",
+          "bunnies",
+          "rabbits"
+        ]
+      },
+      {
+        "count": 10,
+        "values": [
+          "snake",
+          "lizards",
+          "snakes",
+          "turtle",
+          "lizars",
+          "snakes.",
+          "serpent",
+          "lizard"
+        ]
+      },
+      {
+        "count": 7,
+        "values": [
+          "turkeys",
+          "parrots",
+          "parrot"
+        ]
+      },
+      {
+        "count": 5,
+        "values": [
+          "mouse"
+        ]
+      },
+      {
+        "count": 4,
+        "values": [
+          "lion",
+          "lions",
+          "lyon",
+          "tiger"
+        ]
+      },
+      {
+        "count": 4,
+        "values": [
+          "dogs",
+          "a puppie",
+          "dog"
+        ]
+      },
+      {
+        "count": 2,
+        "values": [
+          "rat",
+          "rodent"
+        ]
+      },
+      {
+        "count": 1,
+        "values": [
+          "chicken"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "r2q32",
+    "question": "Name a reason why a child may not want to be friends with another child.",
+    "total": 85,
+    "answers": [
+      {
+        "count": 42,
+        "values": [
+          "did something bad to him",
+          "rude",
+          "scared",
+          "because they fought",
+          "tease the child",
+          "racism",
+          "rudeness",
+          "because it treats evil",
+          "the other boy hits him",
+          "bad boy",
+          "because he is a bad person",
+          "fear",
+          "bullying",
+          "they're selfish",
+          "does not lend toys",
+          "rejection",
+          "selfishness",
+          "unfriendly",
+          "he fights a lot with him",
+          "because fight",
+          "they're a bully",
+          "the other kid is very rude",
+          "bad character",
+          "selfish",
+          "won't share toys",
+          "abuse",
+          "hit",
+          "buying"
+        ]
+      },
+      {
+        "count": 13,
+        "values": [
+          "by ugly",
+          "not common hobbies",
+          "color",
+          "race",
+          "skin color",
+          "why is not neat",
+          "age",
+          "for being black",
+          "dirty",
+          "because he is ugly",
+          "smells bad",
+          "age difference"
+        ]
+      },
+      {
+        "count": 8,
+        "values": [
+          "they don't like each other",
+          "he don't like him",
+          "hate",
+          "dislikes",
+          "he doesn't like him",
+          "discomfort",
+          "does not like"
+        ]
+      },
+      {
+        "count": 8,
+        "values": [
+          "shyness",
+          "shame",
+          "shy"
+        ]
+      },
+      {
+        "count": 7,
+        "values": [
+          "fight",
+          "fights"
+        ]
+      },
+      {
+        "count": 4,
+        "values": [
+          "envy"
+        ]
+      },
+      {
+        "count": 1,
+        "values": [
+          "social status"
+        ]
+      },
+      {
+        "count": 1,
+        "values": [
+          "the sex of the children"
+        ]
+      },
+      {
+        "count": 1,
+        "values": [
+          "he doesn't want to play with him"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "r2q35",
+    "question": "Name a job which has a lot of power and influence which is not part of the government.",
+    "total": 92,
+    "answers": [
+      {
+        "count": 24,
+        "values": [
+          "pdvsa",
+          "ceo",
+          "merchant",
+          "business owner",
+          "president of microsoft",
+          "own a company",
+          "oil tycoon",
+          "businessman",
+          "ceo of a company",
+          "business administration",
+          "ceo of a big company",
+          "ceo of apple",
+          "company director",
+          "ceo of facebook",
+          "entrepreneur",
+          "ceo of a major corporation",
+          "chief executive officer"
+        ]
+      },
+      {
+        "count": 13,
+        "values": [
+          "lawyer",
+          "attorney",
+          "law",
+          "judge"
+        ]
+      },
+      {
+        "count": 11,
+        "values": [
+          "advisors",
+          "instagrammer",
+          "advocacy",
+          "marketing",
+          "celebrity",
+          "actor",
+          "facebook",
+          "be youtuber",
+          "influencer"
+        ]
+      },
+      {
+        "count": 10,
+        "values": [
+          "policeman",
+          "sheriff",
+          "firemen",
+          "military",
+          "fbi",
+          "police",
+          "cop"
+        ]
+      },
+      {
+        "count": 8,
+        "values": [
+          "caretaker",
+          "doctor",
+          "doctors"
+        ]
+      },
+      {
+        "count": 5,
+        "values": [
+          "engineer",
+          "construction work",
+          "work on the internet",
+          "mining",
+          "taskman"
+        ]
+      },
+      {
+        "count": 5,
+        "values": [
+          "accountant",
+          "general manager",
+          "manager"
+        ]
+      },
+      {
+        "count": 4,
+        "values": [
+          "church",
+          "pope"
+        ]
+      },
+      {
+        "count": 3,
+        "values": [
+          "teacher",
+          "nasa",
+          "director of college"
+        ]
+      },
+      {
+        "count": 2,
+        "values": [
+          "musician",
+          "artist"
+        ]
+      },
+      {
+        "count": 2,
+        "values": [
+          "broker",
+          "bank"
+        ]
+      },
+      {
+        "count": 1,
+        "values": [
+          "airport manager"
+        ]
+      },
+      {
+        "count": 1,
+        "values": [
+          "athlete"
+        ]
+      },
+      {
+        "count": 1,
+        "values": [
+          "contractor"
+        ]
+      },
+      {
+        "count": 1,
+        "values": [
+          "drug traffic"
+        ]
+      },
+      {
+        "count": 1,
+        "values": [
+          "journalism"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "r2q37",
+    "question": "Name something that would cause you to stop speaking to your best friend.",
+    "total": 91,
+    "answers": [
+      {
+        "count": 43,
+        "values": [
+          "betrayed",
+          "infidelity with my girlfriend",
+          "lie",
+          "treason",
+          "let me fail as friends",
+          "lie to me",
+          "speak badly about me",
+          "lie to him",
+          "infidelity",
+          "betrayal",
+          "jealousy",
+          "traitor",
+          "fool me",
+          "liar",
+          "cheating",
+          "cheating with your spouse",
+          "dishonesty",
+          "change of attitude",
+          "treachery",
+          "not telling the truth",
+          "trust",
+          "lying",
+          "lies"
+        ]
+      },
+      {
+        "count": 20,
+        "values": [
+          "the insults",
+          "a party",
+          "a fight",
+          "fights",
+          "frighten",
+          "fight",
+          "rencor",
+          "critica",
+          "a discussion",
+          "problems",
+          "problem",
+          "a goal",
+          "conflict",
+          "violence"
+        ]
+      },
+      {
+        "count": 11,
+        "values": [
+          "hypocrisy",
+          "shit face",
+          "to get a fag",
+          "confidence",
+          "fag",
+          "envy",
+          "nigga",
+          "homophobia",
+          "ignoring",
+          "talk"
+        ]
+      },
+      {
+        "count": 8,
+        "values": [
+          "girls",
+          "the brides",
+          "ex",
+          "couples",
+          "girlfriend",
+          "ex girlfriend",
+          "gossip"
+        ]
+      },
+      {
+        "count": 4,
+        "values": [
+          "money",
+          "debt"
+        ]
+      },
+      {
+        "count": 4,
+        "values": [
+          "an emergency",
+          "remoteness",
+          "shooter",
+          "job"
+        ]
+      },
+      {
+        "count": 1,
+        "values": [
+          "belch"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "r2q38",
+    "question": "Name something people buy that lasts a long time.",
+    "total": 97,
+    "answers": [
+      {
+        "count": 20,
+        "values": [
+          "televisor",
+          "television",
+          "pc",
+          "batteries",
+          "cell phone",
+          "phones",
+          "battery",
+          "computer",
+          "watch",
+          "console of video games",
+          "tv",
+          "phone"
+        ]
+      },
+      {
+        "count": 15,
+        "values": [
+          "house",
+          "a house",
+          "houses"
+        ]
+      },
+      {
+        "count": 14,
+        "values": [
+          "food dishes",
+          "flavoring",
+          "candy",
+          "eat",
+          "sausages",
+          "wine",
+          "food",
+          "water",
+          "long lasting milk"
+        ]
+      },
+      {
+        "count": 9,
+        "values": [
+          "old car",
+          "a car",
+          "cars",
+          "car"
+        ]
+      },
+      {
+        "count": 9,
+        "values": [
+          "jackets",
+          "clothing",
+          "clothes",
+          "shoes"
+        ]
+      },
+      {
+        "count": 7,
+        "values": [
+          "refrigerator",
+          "washing machine",
+          "fridge"
+        ]
+      },
+      {
+        "count": 6,
+        "values": [
+          "kitchen"
+        ]
+      },
+      {
+        "count": 5,
+        "values": [
+          "shampoo",
+          "soap",
+          "tooth brusher",
+          "toothpaste"
+        ]
+      },
+      {
+        "count": 2,
+        "values": [
+          "bed"
+        ]
+      },
+      {
+        "count": 2,
+        "values": [
+          "broom"
+        ]
+      },
+      {
+        "count": 2,
+        "values": [
+          "anvil",
+          "hammer"
+        ]
+      },
+      {
+        "count": 1,
+        "values": [
+          "dog"
+        ]
+      },
+      {
+        "count": 1,
+        "values": [
+          "ball"
+        ]
+      },
+      {
+        "count": 1,
+        "values": [
+          "bicycle"
+        ]
+      },
+      {
+        "count": 1,
+        "values": [
+          "christmas tree"
+        ]
+      },
+      {
+        "count": 1,
+        "values": [
+          "dishes"
+        ]
+      },
+      {
+        "count": 1,
+        "values": [
+          "pool"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "r2q39",
+    "question": "Name an activity that's often depicted in movies though people seldom do it in real life.",
+    "total": 87,
+    "answers": [
+      {
+        "count": 18,
+        "values": [
+          "kill the black guy",
+          "shoot",
+          "detective",
+          "assassinations",
+          "shooting",
+          "police chase",
+          "mass murders",
+          "bank robberies",
+          "kill",
+          "murder",
+          "murders",
+          "to kill",
+          "spy",
+          "to  kill"
+        ]
+      },
+      {
+        "count": 14,
+        "values": [
+          "fly through the skies and fall without a scratch",
+          "go to space",
+          "fly",
+          "fly over the rainbow",
+          "flying cars",
+          "parachuting",
+          "skydiving"
+        ]
+      },
+      {
+        "count": 12,
+        "values": [
+          "flight",
+          "fights",
+          "action",
+          "combat",
+          "fight"
+        ]
+      },
+      {
+        "count": 10,
+        "values": [
+          "have casual sex with a stranger",
+          "fall in love at first sight",
+          "acrobatics",
+          "fall in love in short time",
+          "someone be saved at the right time",
+          "drama",
+          "sleep with makeup",
+          "faint",
+          "go to cinema every day",
+          "travel the world"
+        ]
+      },
+      {
+        "count": 8,
+        "values": [
+          "run",
+          "golf",
+          "skating",
+          "to run",
+          "surf",
+          "jogging",
+          "rollerblading",
+          "work out"
+        ]
+      },
+      {
+        "count": 6,
+        "values": [
+          "sing"
+        ]
+      },
+      {
+        "count": 5,
+        "values": [
+          "sex",
+          "buy a dog",
+          "picnic",
+          "travel"
+        ]
+      },
+      {
+        "count": 5,
+        "values": [
+          "kiss in slow motion",
+          "ghost hunt",
+          "looking for the ghost in their house",
+          "alien",
+          "superpowers"
+        ]
+      },
+      {
+        "count": 4,
+        "values": [
+          "walk alone in the dark",
+          "jump on a moving train",
+          "race driver",
+          "race"
+        ]
+      },
+      {
+        "count": 2,
+        "values": [
+          "apologize",
+          "forgive"
+        ]
+      },
+      {
+        "count": 2,
+        "values": [
+          "pranks",
+          "lie"
+        ]
+      },
+      {
+        "count": 1,
+        "values": [
+          "sacrifice"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "r2q40",
+    "question": "Name something scary that people are no longer scared of when they get older.",
+    "total": 93,
+    "answers": [
+      {
+        "count": 26,
+        "values": [
+          "darkness",
+          "dark",
+          "shadow"
+        ]
+      },
+      {
+        "count": 14,
+        "values": [
+          "ghost in the closet",
+          "ghost",
+          "the ghosts",
+          "ghosts"
+        ]
+      },
+      {
+        "count": 12,
+        "values": [
+          "dead",
+          "death",
+          "to the dead",
+          "die alone",
+          "to die"
+        ]
+      },
+      {
+        "count": 9,
+        "values": [
+          "clowns",
+          "the clowns",
+          "clown"
+        ]
+      },
+      {
+        "count": 9,
+        "values": [
+          "monsters in the closet",
+          "monster",
+          "closet monster",
+          "monsters"
+        ]
+      },
+      {
+        "count": 8,
+        "values": [
+          "boogeyman",
+          "the boogeyman"
+        ]
+      },
+      {
+        "count": 5,
+        "values": [
+          "spiders"
+        ]
+      },
+      {
+        "count": 2,
+        "values": [
+          "animals",
+          "dogs"
+        ]
+      },
+      {
+        "count": 2,
+        "values": [
+          "films",
+          "movies"
+        ]
+      },
+      {
+        "count": 1,
+        "values": [
+          "doctor"
+        ]
+      },
+      {
+        "count": 1,
+        "values": [
+          "oldness"
+        ]
+      },
+      {
+        "count": 1,
+        "values": [
+          "lightning"
+        ]
+      },
+      {
+        "count": 1,
+        "values": [
+          "live alone"
+        ]
+      },
+      {
+        "count": 1,
+        "values": [
+          "police"
+        ]
+      },
+      {
+        "count": 1,
+        "values": [
+          "raising kids"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "r2q42",
+    "question": "Name something that would make someone change their return flight.",
+    "total": 91,
+    "answers": [
+      {
+        "count": 33,
+        "values": [
+          "urgency",
+          "a person",
+          "the death of a relative",
+          "a message from someone important",
+          "family disease",
+          "death of a family member",
+          "felt in love",
+          "miss someone",
+          "emergency",
+          "he lost a family member",
+          "an emergency",
+          "family death",
+          "family",
+          "family emergency",
+          "girlfriend",
+          "birth of a son",
+          "family problem",
+          "love",
+          "his poor little angel stays",
+          "a love",
+          "unexpected",
+          "loss of a relative"
+        ]
+      },
+      {
+        "count": 29,
+        "values": [
+          "blizzard",
+          "weather",
+          "calamity",
+          "harsh weather",
+          "storm",
+          "bad weather",
+          "snow storm",
+          "hurricanes"
+        ]
+      },
+      {
+        "count": 7,
+        "values": [
+          "cold",
+          "disease",
+          "get sick",
+          "sickness"
+        ]
+      },
+      {
+        "count": 6,
+        "values": [
+          "forget the passport",
+          "forget your phone",
+          "forget something",
+          "time"
+        ]
+      },
+      {
+        "count": 6,
+        "values": [
+          "delay",
+          "the hour of arrival",
+          "repentance",
+          "bad service",
+          "lag"
+        ]
+      },
+      {
+        "count": 6,
+        "values": [
+          "found job",
+          "work",
+          "impromptu work meeting",
+          "have to do another thing"
+        ]
+      },
+      {
+        "count": 3,
+        "values": [
+          "lack of money",
+          "lost money",
+          "cheaper seats"
+        ]
+      },
+      {
+        "count": 1,
+        "values": [
+          "bad news"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "r2q43",
+    "question": "Name something a delivery person might see in someone's yard that would prevent them from delivering a package.",
+    "total": 93,
+    "answers": [
+      {
+        "count": 61,
+        "values": [
+          "a bad dog",
+          "mad dog",
+          "a dog",
+          "one dog",
+          "rabid dog",
+          "dogs",
+          "a big dog",
+          "big and angry dogs",
+          "angry dog",
+          "dog",
+          "furious dog",
+          "a danger dog"
+        ]
+      },
+      {
+        "count": 6,
+        "values": [
+          "a murder",
+          "a dead body",
+          "dead person",
+          "a dead"
+        ]
+      },
+      {
+        "count": 4,
+        "values": [
+          "long grass",
+          "bag grass",
+          "a cave",
+          "tree"
+        ]
+      },
+      {
+        "count": 3,
+        "values": [
+          "snake",
+          "wild animal",
+          "fish"
+        ]
+      },
+      {
+        "count": 3,
+        "values": [
+          "don't delivery",
+          "closed",
+          "closed bars"
+        ]
+      },
+      {
+        "count": 3,
+        "values": [
+          "naked people",
+          "nudes",
+          "sons"
+        ]
+      },
+      {
+        "count": 2,
+        "values": [
+          "guns",
+          "gun"
+        ]
+      },
+      {
+        "count": 2,
+        "values": [
+          "dog poop",
+          "excrement"
+        ]
+      },
+      {
+        "count": 2,
+        "values": [
+          "traffic"
+        ]
+      },
+      {
+        "count": 2,
+        "values": [
+          "the bottles",
+          "trash"
+        ]
+      },
+      {
+        "count": 1,
+        "values": [
+          "bicycle"
+        ]
+      },
+      {
+        "count": 1,
+        "values": [
+          "broom"
+        ]
+      },
+      {
+        "count": 1,
+        "values": [
+          "the clothes"
+        ]
+      },
+      {
+        "count": 1,
+        "values": [
+          "toys"
+        ]
+      },
+      {
+        "count": 1,
+        "values": [
+          "water sprinklers"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "r2q45",
+    "question": "Name something in your life that could cause you to lose weight.",
+    "total": 95,
+    "answers": [
+      {
+        "count": 35,
+        "values": [
+          "sports.",
+          "run",
+          "walk",
+          "ride the bicycle",
+          "sport",
+          "to run",
+          "exercise",
+          "physical exercise",
+          "training",
+          "gym",
+          "basketball",
+          "treadmill"
+        ]
+      },
+      {
+        "count": 30,
+        "values": [
+          "hungry",
+          "stop eating",
+          "lemons",
+          "diet",
+          "not to eat",
+          "have no time to lunch",
+          "lettuce",
+          "food",
+          "stop eating sugar",
+          "vegetables"
+        ]
+      },
+      {
+        "count": 12,
+        "values": [
+          "sadness",
+          "depression",
+          "death of relative",
+          "disappointments",
+          "losing someone close"
+        ]
+      },
+      {
+        "count": 6,
+        "values": [
+          "tenia",
+          "illness",
+          "disease"
+        ]
+      },
+      {
+        "count": 4,
+        "values": [
+          "amino acids",
+          "herbalife",
+          "drugs",
+          "fiber"
+        ]
+      },
+      {
+        "count": 4,
+        "values": [
+          "stress"
+        ]
+      },
+      {
+        "count": 3,
+        "values": [
+          "sex",
+          "relationship"
+        ]
+      },
+      {
+        "count": 1,
+        "values": [
+          "health"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "r2q46",
+    "question": "Name a reason why you might give a waiter a good tip.",
+    "total": 96,
+    "answers": [
+      {
+        "count": 36,
+        "values": [
+          "excellent service",
+          "for good service",
+          "work",
+          "very good service",
+          "good service",
+          "great service",
+          "getting better",
+          "good services",
+          "service"
+        ]
+      },
+      {
+        "count": 29,
+        "values": [
+          "be attentive to your customers",
+          "good attention",
+          "attention.",
+          "great attention",
+          "buena atencion",
+          "for being attentive and kind",
+          "attention",
+          "attention service"
+        ]
+      },
+      {
+        "count": 9,
+        "values": [
+          "good conduct",
+          "he is a good person",
+          "it was kind to me",
+          "good person",
+          "nice",
+          "kind person",
+          "kindness",
+          "if they are kind to me",
+          "good manners"
+        ]
+      },
+      {
+        "count": 8,
+        "values": [
+          "amiability",
+          "friendly",
+          "friendliness",
+          "family",
+          "smile"
+        ]
+      },
+      {
+        "count": 5,
+        "values": [
+          "speed",
+          "efficient",
+          "fast service"
+        ]
+      },
+      {
+        "count": 2,
+        "values": [
+          "beauty"
+        ]
+      },
+      {
+        "count": 2,
+        "values": [
+          "courtesy",
+          "because they lives basically of waiter"
+        ]
+      },
+      {
+        "count": 2,
+        "values": [
+          "good deal"
+        ]
+      },
+      {
+        "count": 1,
+        "values": [
+          "good treat"
+        ]
+      },
+      {
+        "count": 1,
+        "values": [
+          "being kind"
+        ]
+      },
+      {
+        "count": 1,
+        "values": [
+          "suggestion"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "r2q47",
+    "question": "Name something that you might break on purpose.",
+    "total": 94,
+    "answers": [
+      {
+        "count": 40,
+        "values": [
+          "a plate",
+          "crockery",
+          "a glass",
+          "glass",
+          "a dish",
+          "bottle",
+          "wooden chopsticks",
+          "emergency glass",
+          "cup",
+          "a cup",
+          "plate",
+          "glass plate"
+        ]
+      },
+      {
+        "count": 8,
+        "values": [
+          "envelope",
+          "paper sheet",
+          "a letter",
+          "paper"
+        ]
+      },
+      {
+        "count": 6,
+        "values": [
+          "eggs"
+        ]
+      },
+      {
+        "count": 6,
+        "values": [
+          "pencil"
+        ]
+      },
+      {
+        "count": 6,
+        "values": [
+          "jars",
+          "flower vase",
+          "vase"
+        ]
+      },
+      {
+        "count": 5,
+        "values": [
+          "spaghetti",
+          "cookie"
+        ]
+      },
+      {
+        "count": 4,
+        "values": [
+          "a mirror",
+          "mirror"
+        ]
+      },
+      {
+        "count": 4,
+        "values": [
+          "phone",
+          "cell phone"
+        ]
+      },
+      {
+        "count": 3,
+        "values": [
+          "a balloon",
+          "balloon"
+        ]
+      },
+      {
+        "count": 3,
+        "values": [
+          "ice"
+        ]
+      },
+      {
+        "count": 2,
+        "values": [
+          "a packing",
+          "a box"
+        ]
+      },
+      {
+        "count": 1,
+        "values": [
+          "seal on a bottle"
+        ]
+      },
+      {
+        "count": 1,
+        "values": [
+          "chair"
+        ]
+      },
+      {
+        "count": 1,
+        "values": [
+          "guitar"
+        ]
+      },
+      {
+        "count": 1,
+        "values": [
+          "heart"
+        ]
+      },
+      {
+        "count": 1,
+        "values": [
+          "a dislocated finger"
+        ]
+      },
+      {
+        "count": 1,
+        "values": [
+          "an old lamp"
+        ]
+      },
+      {
+        "count": 1,
+        "values": [
+          "window"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "r2q49",
+    "question": "Name a place where you might have a long conversation with someone who works there.",
+    "total": 94,
+    "answers": [
+      {
+        "count": 31,
+        "values": [
+          "mcdonalds",
+          "restaurant",
+          "cafe",
+          "kfc",
+          "coffee",
+          "nightclub",
+          "bar",
+          "coffee shop",
+          "cafeteria",
+          "dining room",
+          "in a bar",
+          "pub",
+          "a bar",
+          "cafes",
+          "mcdonald",
+          "in the disco"
+        ]
+      },
+      {
+        "count": 14,
+        "values": [
+          "hospital",
+          "psychologist",
+          "psychiatric hospital",
+          "doctor office",
+          "counselor",
+          "therapist"
+        ]
+      },
+      {
+        "count": 12,
+        "values": [
+          "the bank",
+          "a bank",
+          "bank"
+        ]
+      },
+      {
+        "count": 10,
+        "values": [
+          "park",
+          "forest",
+          "square",
+          "garden",
+          "amusement park",
+          "beach"
+        ]
+      },
+      {
+        "count": 9,
+        "values": [
+          "insurance companies",
+          "nasa",
+          "office",
+          "the office",
+          "human resources",
+          "google"
+        ]
+      },
+      {
+        "count": 7,
+        "values": [
+          "cloth store",
+          "clothing store",
+          "mall",
+          "store",
+          "center mall",
+          "supermarket",
+          "walmart"
+        ]
+      },
+      {
+        "count": 3,
+        "values": [
+          "cine",
+          "theater",
+          "movie theater"
+        ]
+      },
+      {
+        "count": 1,
+        "values": [
+          "barbershop"
+        ]
+      },
+      {
+        "count": 1,
+        "values": [
+          "car dealership"
+        ]
+      },
+      {
+        "count": 1,
+        "values": [
+          "church"
+        ]
+      },
+      {
+        "count": 1,
+        "values": [
+          "fire station"
+        ]
+      },
+      {
+        "count": 1,
+        "values": [
+          "government agencies"
+        ]
+      },
+      {
+        "count": 1,
+        "values": [
+          "library"
+        ]
+      },
+      {
+        "count": 1,
+        "values": [
+          "a mechanical workshop"
+        ]
+      },
+      {
+        "count": 1,
+        "values": [
+          "rest room"
+        ]
+      }
+    ]
+  }
+]
