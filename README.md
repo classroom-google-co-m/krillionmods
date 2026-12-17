@@ -7,11 +7,10 @@ A small, single-page Krillion-inspired guessing game with two modes:
 
 ## Project layout
 
-- `index.html` — GitHub Pages entry point
-- `site/index.html` — game page
-- `site/css/style.css` — site styles
-- `site/js/main.js` — game logic
-- `site/assets/` — site artwork and asset notes
+- `index.html` — game page
+- `style.css` — site styles
+- `main.js` — game logic
+- `assets/` — artwork and asset notes
 
 ## Run it
 
